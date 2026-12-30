@@ -1,6 +1,6 @@
 # EyeBreak (`eye-break`)
 
-[🇨🇳 简体中文文档](README.md) · [🚀 3-Minute Quickstart](#-quickstart) · [🔗 Obsidian & AI Activity Log Integration](#obsidian--ai-agent-activity-log-integration) · [🧪 Automated Regression Tests](#️-project-structure--regression-suite)
+[🌐 Studio & More Demos · buzhoustudio.com](https://buzhoustudio.com) · [🇨🇳 简体中文文档](README.md) · [🚀 3-Minute Quickstart](#-quickstart) · [🔗 Obsidian & AI Activity Log Integration](#obsidian--ai-agent-activity-log-integration) · [🧪 Automated Regression Tests](#️-project-structure--regression-suite)
 
 `macOS 13.0+ Universal (arm64 + x86_64)` · `Swift 5 Single-File Zero Dependencies` · `100% Local & Zero Privacy Permissions` · `MIT License`
 
@@ -15,6 +15,8 @@ Living quietly in your macOS menu bar as a blinking cat icon with minutes remain
 ---
 
 ## 📖 What You Get
+
+> 🎬 **Want to explore more demos and open-source tools from our studio? Visit [buzhoustudio.com](https://buzhoustudio.com).**
 
 All previews below are rendered directly offscreen from real AppKit controls via [`tests/render-previews.swift`](tests/render-previews.swift):
 
@@ -92,4 +94,4 @@ python3 tests/run-regression.py
 
 ## License
 
-Released under the [MIT License](LICENSE).
+Open-sourced by [Buzhou Studio (buzhoustudio.com)](https://buzhoustudio.com) under the [MIT License](LICENSE).

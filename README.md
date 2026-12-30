@@ -1,6 +1,6 @@
 # 护眼休息 · 无痛时间块记录 / EyeBreak (`eye-break`)
 
-[🇬🇧 English Documentation](README_EN.md) · [🚀 3 分钟编译安装](#-3-分钟快速安装与使用) · [🔗 接入 Obsidian 与 AI 活动日志](#进阶联动接入-obsidian-与-ai-agent-活动日志自动预填) · [🧪 运行隔离回归测试](#️-目录结构与自动化回归测试)
+[🌐 工作室官网 & 更多演示 · buzhoustudio.com](https://buzhoustudio.com) · [🇬🇧 English Documentation](README_EN.md) · [🚀 3 分钟编译安装](#-3-分钟快速安装与使用) · [🔗 接入 Obsidian 与 AI 活动日志](#进阶联动接入-obsidian-与-ai-agent-活动日志自动预填) · [🧪 运行隔离回归测试](#️-目录结构与自动化回归测试)
 
 `macOS 13.0+ Universal (arm64 + x86_64)` · `Swift 5 单文件零依赖` · `100% 本地存储 · 零系统隐私权限` · `MIT License`
 
@@ -18,6 +18,8 @@
 ---
 
 ## 📖 界面实拍预览（What You Get）
+
+> 🎬 **想看更多演示效果与工作室的其他开源工具？欢迎访问我们的官网 [buzhoustudio.com](https://buzhoustudio.com)。**
 
 以下三张画面均由仓库内 [`tests/render-previews.swift`](tests/render-previews.swift) 调用真实 macOS 原生控件离屏直出：
 
@@ -202,4 +204,4 @@ python3 tests/run-regression.py
 
 ## ⚖️ 开源协议
 
-本项目采用 [MIT License](LICENSE) 开源，欢迎自由使用、定制提醒语、接入你的个人知识库工作流或提交 Issue / PR。
+由 [Buzhou Studio（buzhoustudio.com）](https://buzhoustudio.com) 开源维护。本项目采用 [MIT License](LICENSE) 开源，欢迎自由使用、定制提醒语、接入你的个人知识库工作流或提交 Issue / PR。
